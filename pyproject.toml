@@ -1,0 +1,18 @@
+# Tool configuration only: the scripts are standalone files, there is nothing to install.
+
+[tool.ruff]
+line-length = 120
+target-version = "py38"
+
+[tool.ruff.lint]
+# An explicit, small rule set, so that new Ruff releases do not change what is checked:
+# pycodestyle errors, pyflakes, bugbear, import sorting and pyupgrade.
+select = ["E4", "E7", "E9", "F", "B", "I", "UP"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["scripts"]
+addopts = "-q"

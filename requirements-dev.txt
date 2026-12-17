@@ -1,0 +1,4 @@
+# Only needed for development; the scripts themselves use the standard library only.
+pre-commit>=4.0
+pytest>=7.0
+ruff==0.17.7
